@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 195" width="460" height="195" role="img" aria-label="Zeyad Hassan&#39;s GitHub Stats">
+  <defs>
+    <style>
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #70A5FD; }
+      .pill { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 600; fill: #38BDF8; }
+      .label { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #A9B1D6; }
+      .val { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .lang-name { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 500; fill: #C0CAF5; }
+      .lang-pct { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #7AA2F7; }
+      .footer { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #565F89; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="459" height="194" rx="8" fill="#1A1B27" stroke="#292E42" />
+  <text x="22" y="31" class="title">Zeyad Hassan&#39;s GitHub Stats</text>
+  <rect x="332" y="16" width="106" height="20" rx="10" fill="#24283B" stroke="#292E42" />
+  <text x="385" y="29.5" text-anchor="middle" class="pill">Public + Private</text>
+  <text x="22" y="84" class="label">Pending first GitHub Actions run.</text>
+  <text x="22" y="108" class="label">1. Add repository secret ACCESS_TOKEN (repo + read:user)</text>
+  <text x="22" y="132" class="label">2. Run "Update GitHub Stats" in the Actions tab</text>
+  <text x="22" y="182" class="footer">Awaiting initial workflow sync</text>
+</svg>
