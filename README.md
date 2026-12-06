@@ -118,16 +118,18 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ZoZ641&show_icons=true&theme=tokyonight&hide_border=true" alt="Zeyad Hassan GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZoZ641&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ZoZ641&show_icons=true&theme=tokyonight&hide_border=true" alt="Zeyad Hassan GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZoZ641&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-<br />
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=ZoZ641&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
 
-<img height="165" src="https://streak-stats.demolab.com/?user=ZoZ641&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZoZ641&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ZoZ641&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
 
 </div>
 
