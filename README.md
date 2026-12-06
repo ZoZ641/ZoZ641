@@ -119,8 +119,8 @@
 <div align="center">
 
 <p align="center">
-  <img height="185" src="./assets/stats.svg" alt="Zeyad Hassan GitHub Stats (Public &amp; Private)" />
-  <img height="185" src="./assets/languages.svg" alt="Most Used Languages (Public &amp; Private)" />
+  <img width="48%" src="./assets/stats.svg" alt="Zeyad Hassan GitHub Stats (Public &amp; Private)" />
+  <img width="48%" src="./assets/languages.svg" alt="Most Used Languages (Public &amp; Private)" />
 </p>
 
 <p align="center">
