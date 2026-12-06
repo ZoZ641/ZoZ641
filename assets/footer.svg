@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Zeyad Hassan Footer Wave">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#02569B" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="footerLayer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#02569B" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.4" />
+    </linearGradient>
+    <style>
+      .fwave-a {
+        animation: slideA 8s ease-in-out infinite alternate;
+      }
+      .fwave-b {
+        animation: slideB 6s ease-in-out infinite alternate;
+      }
+      @keyframes slideA {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-50px); }
+      }
+      @keyframes slideB {
+        0% { transform: translateX(-45px); }
+        100% { transform: translateX(15px); }
+      }
+    </style>
+  </defs>
+
+  <path class="fwave-a" d="M -80,44 C 180,10 420,76 680,42 C 920,10 1120,66 1320,38 L 1320,115 L -80,115 Z" fill="url(#footerLayer)" />
+  <path class="fwave-b" d="M -80,58 C 200,88 460,22 740,58 C 980,88 1160,34 1320,56 L 1320,115 L -80,115 Z" fill="url(#footerBg)" opacity="0.92" />
+</svg>
